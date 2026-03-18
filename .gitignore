@@ -1,1 +1,11 @@
-DocGen
+DocGen# IDE / build outputs
+**/bin/
+**/obj/
+**/.vs/
+**/TestResults/
+
+# Node modules
+**/node_modules/
+
+# DocGen folder
+DocGen/
