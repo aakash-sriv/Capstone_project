@@ -1,0 +1,176 @@
+<div class="min-h-screen bg-slate-50 font-sans flex items-center justify-center px-4 py-12">
+
+  <!-- ══════════ CONFIRMATION SUCCESS STATE ══════════ -->
+  <div *ngIf="confirmed" class="max-w-md w-full text-center">
+    <div class="bg-white rounded-3xl shadow-lg border border-slate-100 p-10">
+      <!-- Success Icon -->
+      <div class="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-5 animate-bounce-once">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+      <h2 class="text-2xl font-bold text-slate-800 mb-1">Booking Confirmed!</h2>
+      <p class="text-slate-400 text-sm mb-6">Your appointment has been scheduled successfully.</p>
+
+      <div class="bg-slate-50 rounded-2xl p-5 text-left mb-6 space-y-2">
+        <div class="flex justify-between text-sm">
+          <span class="text-slate-500">Booking ID</span>
+          <span class="font-bold text-indigo-600">{{ bookingId }}</span>
+        </div>
+        <div class="flex justify-between text-sm">
+          <span class="text-slate-500">Doctor</span>
+          <span class="font-semibold text-slate-700">Dr. {{ booking!.doctor.name }}</span>
+        </div>
+        <div class="flex justify-between text-sm">
+          <span class="text-slate-500">Time</span>
+          <span class="font-semibold text-slate-700">{{ booking!.slot }}</span>
+        </div>
+        <div class="flex justify-between text-sm">
+          <span class="text-slate-500">Date</span>
+          <span class="font-semibold text-slate-700">{{ appointmentDate }}</span>
+        </div>
+        <div class="border-t border-slate-200 pt-2 flex justify-between text-sm">
+          <span class="text-slate-500 font-medium">Amount Paid</span>
+          <span class="font-bold text-emerald-600">₹{{ booking!.charge }}</span>
+        </div>
+      </div>
+
+      <button (click)="goToDashboard()"
+        class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 rounded-xl transition-all duration-200 active:scale-95">
+        Back to Dashboard
+      </button>
+      <p class="text-xs text-slate-400 mt-4 animate-pulse">Redirecting to Dashboard in 3 seconds...</p>
+    </div>
+  </div>
+
+  <!-- ══════════ BOOKING SUMMARY FORM ══════════ -->
+  <div *ngIf="!confirmed && booking" class="max-w-lg w-full">
+
+    <!-- Header -->
+    <div class="text-center mb-8">
+      <div class="w-14 h-14 bg-indigo-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg>
+      </div>
+      <h1 class="text-2xl font-bold text-slate-800">Confirm Your Booking</h1>
+      <p class="text-slate-400 text-sm mt-1">Please review the details before confirming</p>
+    </div>
+
+    <!-- Error Message -->
+    <div *ngIf="errorMessage" class="bg-rose-50 border border-rose-100 p-4 rounded-2xl text-rose-600 text-sm font-medium mb-5 flex items-center gap-3">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+        <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+      </svg>
+      {{ errorMessage }}
+    </div>
+
+    <!-- Summary Card -->
+    <div class="bg-white rounded-3xl shadow-sm border border-slate-100 overflow-hidden mb-5">
+
+      <!-- Doctor Info Row -->
+      <div class="flex items-center gap-4 p-6 border-b border-slate-100">
+        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-white text-lg font-bold flex-shrink-0"
+          [style.background]="getAvatarColor(booking.doctor.name)">
+          {{ getInitials(booking.doctor.name) }}
+        </div>
+        <div class="flex-1">
+          <h3 class="font-bold text-slate-900 text-base">Dr. {{ booking.doctor.name }}</h3>
+          <p class="text-slate-500 text-sm">{{ booking.doctor.specialization }}</p>
+          <div class="flex items-center gap-0.5 mt-1">
+            <span *ngFor="let star of starsArray(booking.doctor.rating)"
+              [class]="star ? 'text-amber-400' : 'text-slate-200'"
+              class="text-sm leading-none">★</span>
+            <span class="text-xs text-slate-500 ml-1">{{ booking.doctor.rating.toFixed(1) }}</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Appointment Details -->
+      <div class="p-6 space-y-4">
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 rounded-lg bg-indigo-50 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-indigo-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <div>
+            <p class="text-xs text-slate-400 font-medium uppercase tracking-wide">Date</p>
+            <p class="text-sm font-semibold text-slate-700 mt-0.5">{{ appointmentDate }}</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 rounded-lg bg-purple-50 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-purple-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div>
+            <p class="text-xs text-slate-400 font-medium uppercase tracking-wide">Time Slot</p>
+            <p class="text-sm font-semibold text-slate-700 mt-0.5">{{ booking.slot }} <span class="text-slate-400 font-normal">(30 min session)</span></p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <div>
+            <p class="text-xs text-slate-400 font-medium uppercase tracking-wide">Location</p>
+            <p class="text-sm font-semibold text-slate-700 mt-0.5">{{ booking.doctor.city }}, India</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fee Breakdown -->
+      <div class="bg-slate-50 border-t border-slate-100 p-6">
+        <h4 class="text-xs font-semibold text-slate-400 uppercase tracking-wide mb-3">Fee Breakdown</h4>
+        <div class="space-y-2">
+          <div class="flex justify-between text-sm">
+            <span class="text-slate-500">Consultation fee</span>
+            <span class="text-slate-700 font-medium">₹230</span>
+          </div>
+          <div class="flex justify-between text-sm">
+            <span class="text-slate-500">Platform fee</span>
+            <span class="text-slate-700 font-medium">₹20</span>
+          </div>
+          <div class="border-t border-slate-200 pt-2 flex justify-between">
+            <span class="font-bold text-slate-800">Total</span>
+            <span class="font-bold text-indigo-700 text-lg">₹{{ booking.charge }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Note -->
+    <div class="flex items-start gap-2.5 bg-amber-50 border border-amber-200 rounded-2xl px-5 py-4 mb-5">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-amber-500 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+      <p class="text-xs text-amber-700 leading-relaxed">
+        Payment will be collected at the clinic. Please arrive 10 minutes early for your appointment.
+      </p>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="flex gap-3">
+      <button (click)="goToDashboard()" [disabled]="loading"
+        class="flex-1 bg-white hover:bg-slate-50 text-slate-600 border border-slate-200 font-semibold py-3.5 rounded-xl transition-all text-sm disabled:opacity-50">
+        Cancel
+      </button>
+      <button (click)="confirmBooking()" [disabled]="loading"
+        class="flex-2 flex-grow-[2] bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3.5 rounded-xl shadow-md shadow-indigo-200 transition-all duration-200 active:scale-95 flex items-center justify-center gap-2 disabled:bg-indigo-400">
+        <div *ngIf="loading" class="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>
+        <svg *ngIf="!loading" xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+        </svg>
+        {{ loading ? 'Securing Slot...' : 'Confirm Booking · ₹' + booking.charge }}
+      </button>
+    </div>
+
+  </div>
+</div>

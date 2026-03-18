@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|c:\\users\\iaman\\source\\repos\\atomicityexsalesproduct\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|c:\\users\\iaman\\source\\repos\\atomicityexsalesproduct\\services\\salesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|solutionrelative:services\\salesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|c:\\users\\iaman\\source\\repos\\atomicityexsalesproduct\\controllers\\cartitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|solutionrelative:controllers\\cartitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|c:\\users\\iaman\\source\\repos\\atomicityexsalesproduct\\views\\cartitems\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|solutionrelative:views\\cartitems\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|c:\\users\\iaman\\source\\repos\\atomicityexsalesproduct\\controllers\\appuserscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|solutionrelative:controllers\\appuserscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|c:\\users\\iaman\\source\\repos\\atomicityexsalesproduct\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|c:\\users\\iaman\\source\\repos\\atomicityexsalesproduct\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B602E83C-044A-404D-9506-B91EBF6B5559}|AtomicityExSalesProduct.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:10:23.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppUsersController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Controllers\\AppUsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AppUsersController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Controllers\\AppUsersController.cs",
+              "RelativeToolTip": "Controllers\\AppUsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:10:18.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Controllers\\CartItemsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartItemsController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Controllers\\CartItemsController.cs",
+              "RelativeToolTip": "Controllers\\CartItemsController.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAUwEMAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:10:06.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SalesService.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Services\\SalesService.cs",
+              "RelativeDocumentMoniker": "Services\\SalesService.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Services\\SalesService.cs",
+              "RelativeToolTip": "Services\\SalesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T05:58:19.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Views\\CartItems\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Views\\CartItems\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Views\\CartItems\\Checkout.cshtml",
+              "RelativeToolTip": "Views\\CartItems\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T06:04:21.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T06:00:52.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AtomicityExSalesProduct\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:00:36.26Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

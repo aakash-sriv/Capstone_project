@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iaman\\source\\repos\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3649EB26-DFCC-46BD-AC8D-5AB40E2E2551}|ConsoleApp1.csproj|c:\\users\\iaman\\source\\repos\\consoleapp1\\inheritance\\inheritance1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3649EB26-DFCC-46BD-AC8D-5AB40E2E2551}|ConsoleApp1.csproj|solutionrelative:inheritance\\inheritance1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3649EB26-DFCC-46BD-AC8D-5AB40E2E2551}|ConsoleApp1.csproj|c:\\users\\iaman\\source\\repos\\consoleapp1\\inheritance\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3649EB26-DFCC-46BD-AC8D-5AB40E2E2551}|ConsoleApp1.csproj|solutionrelative:inheritance\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ConsoleApp1||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3649EB26-DFCC-46BD-AC8D-5AB40E2E2551}|ConsoleApp1.csproj|c:\\users\\iaman\\source\\repos\\consoleapp1\\constructors\\constructorsdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3649EB26-DFCC-46BD-AC8D-5AB40E2E2551}|ConsoleApp1.csproj|solutionrelative:constructors\\constructorsdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3649EB26-DFCC-46BD-AC8D-5AB40E2E2551}|ConsoleApp1.csproj|c:\\users\\iaman\\source\\repos\\consoleapp1\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\ConsoleApp1\\Inheritance\\Class1.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Class1.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\ConsoleApp1\\Inheritance\\Class1.cs",
+              "RelativeToolTip": "Inheritance\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T03:34:04.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Inheritance1.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\ConsoleApp1\\Inheritance\\Inheritance1.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Inheritance1.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\ConsoleApp1\\Inheritance\\Inheritance1.cs",
+              "RelativeToolTip": "Inheritance\\Inheritance1.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T03:26:31.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConstructorsDemo.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\ConsoleApp1\\Constructors\\ConstructorsDemo.cs",
+              "RelativeDocumentMoniker": "Constructors\\ConstructorsDemo.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\ConsoleApp1\\Constructors\\ConstructorsDemo.cs",
+              "RelativeToolTip": "Constructors\\ConstructorsDemo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:13:58.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsoleApp1",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\ConsoleApp1\\ConsoleApp1.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp1.csproj",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\ConsoleApp1\\ConsoleApp1.csproj",
+              "RelativeToolTip": "ConsoleApp1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-01T13:26:07.625Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

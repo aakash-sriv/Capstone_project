@@ -1,0 +1,52 @@
+<div class="flex min-h-screen items-center justify-center p-4 relative overflow-hidden">
+  <!-- Decorative background elements -->
+  <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-indigo-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
+  <div class="absolute top-[20%] right-[-10%] w-96 h-96 bg-purple-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+  <div class="absolute bottom-[-20%] left-[20%] w-96 h-96 bg-pink-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
+
+  <!-- Glassmorphism Card -->
+  <div class="relative w-full max-w-md backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] p-8 transition-transform hover:scale-[1.01] duration-300">
+    
+    <div class="text-center mb-8">
+      <h1 class="text-3xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-400 mb-2">
+        Welcome Back
+      </h1>
+      <p class="text-slate-400 text-sm">Please enter your details to sign in.</p>
+    </div>
+
+    <form (ngSubmit)="login()" class="space-y-6">
+      <!-- Use Username instead of Email based on the backend DTO logic -->
+      <div>
+        <label for="username" class="block text-sm font-medium text-slate-300 mb-1">Username</label>
+        <div class="relative">
+          <input type="text" id="username" name="username" [(ngModel)]="user.username" required 
+            class="w-full bg-slate-800/50 border border-slate-700/50 rounded-lg px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-300 backdrop-blur-sm"
+            placeholder="Your Username">
+        </div>
+      </div>
+
+      <div>
+        <label for="password" class="block text-sm font-medium text-slate-300 mb-1">Password</label>
+        <div class="relative">
+          <input type="password" id="password" name="password" [(ngModel)]="user.password" required 
+            class="w-full bg-slate-800/50 border border-slate-700/50 rounded-lg px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-300 backdrop-blur-sm"
+            placeholder="••••••••">
+        </div>
+      </div>
+
+      <div *ngIf="errorMessage" class="text-red-400 text-sm mt-2 text-center">
+        {{ errorMessage }}
+      </div>
+
+      <button type="submit" 
+        class="w-full bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-400 hover:to-purple-500 text-white font-semibold py-3 px-4 rounded-lg shadow-lg shadow-indigo-500/30 transform transition-all active:scale-95 duration-200">
+        Sign in
+      </button>
+    </form>
+
+    <div class="mt-8 text-center text-sm text-slate-400">
+      Don't have an account? 
+      <a routerLink="/register" class="text-indigo-400 hover:text-indigo-300 font-medium transition-colors cursor-pointer">Sign up now</a>
+    </div>
+  </div>
+</div>

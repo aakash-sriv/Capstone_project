@@ -1,0 +1,11 @@
+C:\Users\iaman\source\repos\EFExample\MyModels\bin\Debug\net8.0\MyModels.deps.json
+C:\Users\iaman\source\repos\EFExample\MyModels\bin\Debug\net8.0\MyModels.dll
+C:\Users\iaman\source\repos\EFExample\MyModels\bin\Debug\net8.0\MyModels.pdb
+C:\Users\iaman\source\repos\EFExample\MyModels\obj\Debug\net8.0\MyModels.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iaman\source\repos\EFExample\MyModels\obj\Debug\net8.0\MyModels.AssemblyInfoInputs.cache
+C:\Users\iaman\source\repos\EFExample\MyModels\obj\Debug\net8.0\MyModels.AssemblyInfo.cs
+C:\Users\iaman\source\repos\EFExample\MyModels\obj\Debug\net8.0\MyModels.csproj.CoreCompileInputs.cache
+C:\Users\iaman\source\repos\EFExample\MyModels\obj\Debug\net8.0\MyModels.dll
+C:\Users\iaman\source\repos\EFExample\MyModels\obj\Debug\net8.0\refint\MyModels.dll
+C:\Users\iaman\source\repos\EFExample\MyModels\obj\Debug\net8.0\MyModels.pdb
+C:\Users\iaman\source\repos\EFExample\MyModels\obj\Debug\net8.0\ref\MyModels.dll

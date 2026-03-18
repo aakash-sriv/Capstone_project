@@ -1,0 +1,17 @@
+C:\Users\iaman\source\repos\EFExample\repo\bin\Debug\net8.0\repo.deps.json
+C:\Users\iaman\source\repos\EFExample\repo\bin\Debug\net8.0\repo.runtimeconfig.json
+C:\Users\iaman\source\repos\EFExample\repo\bin\Debug\net8.0\repo.dll
+C:\Users\iaman\source\repos\EFExample\repo\bin\Debug\net8.0\repo.pdb
+C:\Users\iaman\source\repos\EFExample\repo\bin\Debug\net8.0\MyModels.dll
+C:\Users\iaman\source\repos\EFExample\repo\bin\Debug\net8.0\MyModels.pdb
+C:\Users\iaman\source\repos\EFExample\repo\obj\Debug\net8.0\repo.csproj.AssemblyReference.cache
+C:\Users\iaman\source\repos\EFExample\repo\obj\Debug\net8.0\repo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iaman\source\repos\EFExample\repo\obj\Debug\net8.0\repo.AssemblyInfoInputs.cache
+C:\Users\iaman\source\repos\EFExample\repo\obj\Debug\net8.0\repo.AssemblyInfo.cs
+C:\Users\iaman\source\repos\EFExample\repo\obj\Debug\net8.0\repo.csproj.CoreCompileInputs.cache
+C:\Users\iaman\source\repos\EFExample\repo\obj\Debug\net8.0\repo.csproj.Up2Date
+C:\Users\iaman\source\repos\EFExample\repo\obj\Debug\net8.0\repo.dll
+C:\Users\iaman\source\repos\EFExample\repo\obj\Debug\net8.0\refint\repo.dll
+C:\Users\iaman\source\repos\EFExample\repo\obj\Debug\net8.0\repo.pdb
+C:\Users\iaman\source\repos\EFExample\repo\obj\Debug\net8.0\repo.genruntimeconfig.cache
+C:\Users\iaman\source\repos\EFExample\repo\obj\Debug\net8.0\ref\repo.dll

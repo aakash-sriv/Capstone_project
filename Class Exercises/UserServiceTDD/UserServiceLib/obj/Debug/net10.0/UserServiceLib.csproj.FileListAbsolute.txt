@@ -1,0 +1,11 @@
+C:\Users\iaman\source\repos\UserServiceTDD\UserServiceLib\bin\Debug\net10.0\UserServiceLib.deps.json
+C:\Users\iaman\source\repos\UserServiceTDD\UserServiceLib\bin\Debug\net10.0\UserServiceLib.dll
+C:\Users\iaman\source\repos\UserServiceTDD\UserServiceLib\bin\Debug\net10.0\UserServiceLib.pdb
+C:\Users\iaman\source\repos\UserServiceTDD\UserServiceLib\obj\Debug\net10.0\UserServiceLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iaman\source\repos\UserServiceTDD\UserServiceLib\obj\Debug\net10.0\UserServiceLib.AssemblyInfoInputs.cache
+C:\Users\iaman\source\repos\UserServiceTDD\UserServiceLib\obj\Debug\net10.0\UserServiceLib.AssemblyInfo.cs
+C:\Users\iaman\source\repos\UserServiceTDD\UserServiceLib\obj\Debug\net10.0\UserServiceLib.csproj.CoreCompileInputs.cache
+C:\Users\iaman\source\repos\UserServiceTDD\UserServiceLib\obj\Debug\net10.0\UserServiceLib.dll
+C:\Users\iaman\source\repos\UserServiceTDD\UserServiceLib\obj\Debug\net10.0\refint\UserServiceLib.dll
+C:\Users\iaman\source\repos\UserServiceTDD\UserServiceLib\obj\Debug\net10.0\UserServiceLib.pdb
+C:\Users\iaman\source\repos\UserServiceTDD\UserServiceLib\obj\Debug\net10.0\ref\UserServiceLib.dll

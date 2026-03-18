@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iaman\\source\\repos\\LibraryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8D29FF-9D50-462D-A8D8-CA6FBC6BB904}|..\\LibraryManagementSystem.Tests\\LibraryManagementSystem.Tests.csproj|c:\\users\\iaman\\source\\repos\\librarymanagementsystem.tests\\librarytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9D524AC-FC6F-42C5-92C6-4C66C037D0E8}|LibraryManagementSystem.csproj|c:\\users\\iaman\\source\\repos\\librarymanagementsystem\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9D524AC-FC6F-42C5-92C6-4C66C037D0E8}|LibraryManagementSystem.csproj|solutionrelative:library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9D524AC-FC6F-42C5-92C6-4C66C037D0E8}|LibraryManagementSystem.csproj|c:\\users\\iaman\\source\\repos\\librarymanagementsystem\\borrower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9D524AC-FC6F-42C5-92C6-4C66C037D0E8}|LibraryManagementSystem.csproj|solutionrelative:borrower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9D524AC-FC6F-42C5-92C6-4C66C037D0E8}|LibraryManagementSystem.csproj|c:\\users\\iaman\\source\\repos\\librarymanagementsystem\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9D524AC-FC6F-42C5-92C6-4C66C037D0E8}|LibraryManagementSystem.csproj|solutionrelative:book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Library.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\LibraryManagementSystem\\Library.cs",
+              "RelativeDocumentMoniker": "Library.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\LibraryManagementSystem\\Library.cs",
+              "RelativeToolTip": "Library.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAswDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:17:15.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Borrower.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\LibraryManagementSystem\\Borrower.cs",
+              "RelativeDocumentMoniker": "Borrower.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\LibraryManagementSystem\\Borrower.cs",
+              "RelativeToolTip": "Borrower.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAxwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:16:27.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LibraryTests.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\LibraryManagementSystem.Tests\\LibraryTests.cs",
+              "RelativeDocumentMoniker": "..\\LibraryManagementSystem.Tests\\LibraryTests.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\LibraryManagementSystem.Tests\\LibraryTests.cs",
+              "RelativeToolTip": "..\\LibraryManagementSystem.Tests\\LibraryTests.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:13:55.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\LibraryManagementSystem\\Book.cs",
+              "RelativeDocumentMoniker": "Book.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\LibraryManagementSystem\\Book.cs",
+              "RelativeToolTip": "Book.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA7wB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:11:15.368Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

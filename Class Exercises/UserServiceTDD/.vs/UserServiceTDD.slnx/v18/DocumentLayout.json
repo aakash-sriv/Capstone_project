@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iaman\\source\\repos\\UserServiceTDD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9202E1C5-CCDF-453F-B16D-6BF159EE16F9}|UserServiceLib.Tests\\UserServiceLib.Tests.csproj|c:\\users\\iaman\\source\\repos\\userservicetdd\\userservicelib.tests\\userservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9202E1C5-CCDF-453F-B16D-6BF159EE16F9}|UserServiceLib.Tests\\UserServiceLib.Tests.csproj|solutionrelative:userservicelib.tests\\userservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DDD7F0D-AC5B-4528-8726-CA0B5017E841}|UserServiceLib\\UserServiceLib.csproj|c:\\users\\iaman\\source\\repos\\userservicetdd\\userservicelib\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DDD7F0D-AC5B-4528-8726-CA0B5017E841}|UserServiceLib\\UserServiceLib.csproj|solutionrelative:userservicelib\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DDD7F0D-AC5B-4528-8726-CA0B5017E841}|UserServiceLib\\UserServiceLib.csproj|c:\\users\\iaman\\source\\repos\\userservicetdd\\userservicelib\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DDD7F0D-AC5B-4528-8726-CA0B5017E841}|UserServiceLib\\UserServiceLib.csproj|solutionrelative:userservicelib\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DDD7F0D-AC5B-4528-8726-CA0B5017E841}|UserServiceLib\\UserServiceLib.csproj|c:\\users\\iaman\\source\\repos\\userservicetdd\\userservicelib\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DDD7F0D-AC5B-4528-8726-CA0B5017E841}|UserServiceLib\\UserServiceLib.csproj|solutionrelative:userservicelib\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\UserServiceTDD\\UserServiceLib\\UserService.cs",
+              "RelativeDocumentMoniker": "UserServiceLib\\UserService.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\UserServiceTDD\\UserServiceLib\\UserService.cs",
+              "RelativeToolTip": "UserServiceLib\\UserService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:37:10.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\UserServiceTDD\\UserServiceLib\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "UserServiceLib\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\UserServiceTDD\\UserServiceLib\\IUserRepository.cs",
+              "RelativeToolTip": "UserServiceLib\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:36:49.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\UserServiceTDD\\UserServiceLib\\User.cs",
+              "RelativeDocumentMoniker": "UserServiceLib\\User.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\UserServiceTDD\\UserServiceLib\\User.cs",
+              "RelativeToolTip": "UserServiceLib\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:28:56.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\UserServiceTDD\\UserServiceLib.Tests\\UserServiceTests.cs",
+              "RelativeDocumentMoniker": "UserServiceLib.Tests\\UserServiceTests.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\UserServiceTDD\\UserServiceLib.Tests\\UserServiceTests.cs",
+              "RelativeToolTip": "UserServiceLib.Tests\\UserServiceTests.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwDcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:29:45.328Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

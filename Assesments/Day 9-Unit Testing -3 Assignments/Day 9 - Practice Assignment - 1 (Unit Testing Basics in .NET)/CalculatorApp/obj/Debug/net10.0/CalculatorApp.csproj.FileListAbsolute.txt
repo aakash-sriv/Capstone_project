@@ -1,0 +1,11 @@
+E:\WiproCapstone\CalculatorApp\bin\Debug\net10.0\CalculatorApp.deps.json
+E:\WiproCapstone\CalculatorApp\bin\Debug\net10.0\CalculatorApp.dll
+E:\WiproCapstone\CalculatorApp\bin\Debug\net10.0\CalculatorApp.pdb
+E:\WiproCapstone\CalculatorApp\obj\Debug\net10.0\CalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\WiproCapstone\CalculatorApp\obj\Debug\net10.0\CalculatorApp.AssemblyInfoInputs.cache
+E:\WiproCapstone\CalculatorApp\obj\Debug\net10.0\CalculatorApp.AssemblyInfo.cs
+E:\WiproCapstone\CalculatorApp\obj\Debug\net10.0\CalculatorApp.csproj.CoreCompileInputs.cache
+E:\WiproCapstone\CalculatorApp\obj\Debug\net10.0\CalculatorApp.dll
+E:\WiproCapstone\CalculatorApp\obj\Debug\net10.0\refint\CalculatorApp.dll
+E:\WiproCapstone\CalculatorApp\obj\Debug\net10.0\CalculatorApp.pdb
+E:\WiproCapstone\CalculatorApp\obj\Debug\net10.0\ref\CalculatorApp.dll

@@ -1,0 +1,265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\interfaces\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:interfaces\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\models\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:models\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\services\\reportsaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:services\\reportsaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\formatters\\pdfformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:formatters\\pdfformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\formatters\\excelformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:formatters\\excelformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\services\\reportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:services\\reportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\documents\\worddocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:documents\\worddocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\documents\\documentfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:documents\\documentfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\documents\\pdfdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:documents\\pdfdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\documents\\idocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:documents\\idocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\interfaces\\ireportsaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:interfaces\\ireportsaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|e:\\solid reporting system project\\solidreportingsystem\\interfaces\\ireprotgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DED28-4EB1-7367-22B8-CCCFE26B5C1A}|SolidReportingSystem.csproj|solutionrelative:interfaces\\ireprotgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IReportFormatter.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Interfaces\\IReportFormatter.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IReportFormatter.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Interfaces\\IReportFormatter.cs",
+              "RelativeToolTip": "Interfaces\\IReportFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:02:53.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Report.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Models\\Report.cs",
+              "RelativeDocumentMoniker": "Models\\Report.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Models\\Report.cs",
+              "RelativeToolTip": "Models\\Report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:09:40.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SalesReport.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Models\\SalesReport.cs",
+              "RelativeDocumentMoniker": "Models\\SalesReport.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Models\\SalesReport.cs",
+              "RelativeToolTip": "Models\\SalesReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:10:08.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "Services\\ReportService.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Services\\ReportService.cs",
+              "RelativeToolTip": "Services\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:04:17.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T17:58:15.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportSaver.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Services\\ReportSaver.cs",
+              "RelativeDocumentMoniker": "Services\\ReportSaver.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Services\\ReportSaver.cs",
+              "RelativeToolTip": "Services\\ReportSaver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:02:18.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PdfFormatter.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Formatters\\PdfFormatter.cs",
+              "RelativeDocumentMoniker": "Formatters\\PdfFormatter.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Formatters\\PdfFormatter.cs",
+              "RelativeToolTip": "Formatters\\PdfFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:03:19.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExcelFormatter.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Formatters\\ExcelFormatter.cs",
+              "RelativeDocumentMoniker": "Formatters\\ExcelFormatter.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Formatters\\ExcelFormatter.cs",
+              "RelativeToolTip": "Formatters\\ExcelFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:03:48.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportGenerator.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Services\\ReportGenerator.cs",
+              "RelativeDocumentMoniker": "Services\\ReportGenerator.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Services\\ReportGenerator.cs",
+              "RelativeToolTip": "Services\\ReportGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:00:51.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WordDocument.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Documents\\WordDocument.cs",
+              "RelativeDocumentMoniker": "Documents\\WordDocument.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Documents\\WordDocument.cs",
+              "RelativeToolTip": "Documents\\WordDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:06:21.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DocumentFactory.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Documents\\DocumentFactory.cs",
+              "RelativeDocumentMoniker": "Documents\\DocumentFactory.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Documents\\DocumentFactory.cs",
+              "RelativeToolTip": "Documents\\DocumentFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:06:47.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PdfDocument.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Documents\\PdfDocument.cs",
+              "RelativeDocumentMoniker": "Documents\\PdfDocument.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Documents\\PdfDocument.cs",
+              "RelativeToolTip": "Documents\\PdfDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:05:56.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IDocument.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Documents\\IDocument.cs",
+              "RelativeDocumentMoniker": "Documents\\IDocument.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Documents\\IDocument.cs",
+              "RelativeToolTip": "Documents\\IDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:05:30.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IReportSaver.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Interfaces\\IReportSaver.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IReportSaver.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Interfaces\\IReportSaver.cs",
+              "RelativeToolTip": "Interfaces\\IReportSaver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:01:34.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IReprotGenerator.cs",
+              "DocumentMoniker": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Interfaces\\IReprotGenerator.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IReprotGenerator.cs",
+              "ToolTip": "E:\\SOLID Reporting System Project\\SolidReportingSystem\\Interfaces\\IReprotGenerator.cs",
+              "RelativeToolTip": "Interfaces\\IReprotGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:00:12.862Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

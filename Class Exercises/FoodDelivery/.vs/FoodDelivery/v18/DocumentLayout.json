@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iaman\\source\\repos\\FoodDelivery\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{784DC367-2943-4E0D-9B46-A3C6D15E25F0}|..\\AuthenticationExample\\AuthenticationExample.csproj|c:\\users\\iaman\\source\\repos\\authenticationexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F881E649-37F0-4E85-9B91-761784129B64}|..\\WebAPI1\\WebAPI1.csproj|c:\\users\\iaman\\source\\repos\\webapi1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94D481D5-6A79-463F-A9D3-13A8A9ADCEC2}|..\\DAL\\DAL.csproj|c:\\users\\iaman\\source\\repos\\dal\\pharmacycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{591233ED-437A-4456-8CDE-F07215CD98E7}|..\\Models\\Models.csproj|c:\\users\\iaman\\source\\repos\\models\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F881E649-37F0-4E85-9B91-761784129B64}|..\\WebAPI1\\WebAPI1.csproj|c:\\users\\iaman\\source\\repos\\webapi1\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Medicine.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\Models\\Medicine.cs",
+              "RelativeDocumentMoniker": "..\\Models\\Medicine.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\Models\\Medicine.cs",
+              "RelativeToolTip": "..\\Models\\Medicine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:38:01.108Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PharmacyContext.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\DAL\\PharmacyContext.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\PharmacyContext.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\DAL\\PharmacyContext.cs",
+              "RelativeToolTip": "..\\DAL\\PharmacyContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:42:50.584Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthenticationExample\\Program.cs",
+              "RelativeDocumentMoniker": "..\\AuthenticationExample\\Program.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthenticationExample\\Program.cs",
+              "RelativeToolTip": "..\\AuthenticationExample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:33:45.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\WebAPI1\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\WebAPI1\\appsettings.json",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\WebAPI1\\appsettings.json",
+              "RelativeToolTip": "..\\WebAPI1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-19T05:01:08.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\WebAPI1\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "..\\WebAPI1\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\WebAPI1\\Models\\Book.cs",
+              "RelativeToolTip": "..\\WebAPI1\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:06:37.608Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

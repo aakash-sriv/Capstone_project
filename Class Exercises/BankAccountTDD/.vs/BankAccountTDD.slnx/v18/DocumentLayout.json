@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iaman\\source\\repos\\BankAccountTDD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{146A6476-7D99-4926-9EA2-D4EB9E7FE75A}|BankAccountLib\\BankAccountLib.csproj|c:\\users\\iaman\\source\\repos\\bankaccounttdd\\bankaccountlib\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{146A6476-7D99-4926-9EA2-D4EB9E7FE75A}|BankAccountLib\\BankAccountLib.csproj|solutionrelative:bankaccountlib\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A6F05F-EB42-4A3D-9638-AB06766C2FF3}|BankAccountLib.Tests\\BankAccountLib.Tests.csproj|c:\\users\\iaman\\source\\repos\\bankaccounttdd\\bankaccountlib.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4A6F05F-EB42-4A3D-9638-AB06766C2FF3}|BankAccountLib.Tests\\BankAccountLib.Tests.csproj|solutionrelative:bankaccountlib.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\BankAccountTDD\\BankAccountLib.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "BankAccountLib.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\BankAccountTDD\\BankAccountLib.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "BankAccountLib.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T03:43:02.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\BankAccountTDD\\BankAccountLib\\BankAccount.cs",
+              "RelativeDocumentMoniker": "BankAccountLib\\BankAccount.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\BankAccountTDD\\BankAccountLib\\BankAccount.cs",
+              "RelativeToolTip": "BankAccountLib\\BankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T03:42:30.897Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

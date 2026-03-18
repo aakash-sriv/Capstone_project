@@ -1,0 +1,274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\controllers\\partiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:controllers\\partiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\views\\parties\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:views\\parties\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\views\\foods\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:views\\foods\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\controllers\\foodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:controllers\\foodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\views\\foods\\filter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:views\\foods\\filter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEB3DC7C-5059-F4AD-2883-65AE6414B1AF}|..\\DAL\\DAL.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\dal\\fooddeliverydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\controllers\\cartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:controllers\\cartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\views\\carts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:views\\carts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\controllers\\productssoldscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:controllers\\productssoldscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|c:\\users\\iaman\\source\\repos\\authfooddelivery\\authfooddelivery\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67F6A67F-006F-8FCF-AA6D-43B9271EFF7A}|FoodDelivery.csproj|solutionrelative:controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Signup.cshtml",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Views\\Parties\\Signup.cshtml",
+              "RelativeDocumentMoniker": "Views\\Parties\\Signup.cshtml",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Views\\Parties\\Signup.cshtml",
+              "RelativeToolTip": "Views\\Parties\\Signup.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T04:26:09.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PartiesController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\PartiesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PartiesController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\PartiesController.cs",
+              "RelativeToolTip": "Controllers\\PartiesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T04:20:22.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T04:12:38.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-21T04:01:35.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Views\\Foods\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Foods\\Create.cshtml",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Views\\Foods\\Create.cshtml",
+              "RelativeToolTip": "Views\\Foods\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T04:15:17.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FoodsController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\FoodsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FoodsController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\FoodsController.cs",
+              "RelativeToolTip": "Controllers\\FoodsController.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAAwL0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:16:56.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:25:47.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Filter.cshtml",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Views\\Foods\\Filter.cshtml",
+              "RelativeDocumentMoniker": "Views\\Foods\\Filter.cshtml",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Views\\Foods\\Filter.cshtml",
+              "RelativeToolTip": "Views\\Foods\\Filter.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABQAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T11:36:52.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FoodDeliveryDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\DAL\\FoodDeliveryDbContext.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\FoodDeliveryDbContext.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\DAL\\FoodDeliveryDbContext.cs",
+              "RelativeToolTip": "..\\DAL\\FoodDeliveryDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:34:40.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CartsController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\CartsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartsController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\CartsController.cs",
+              "RelativeToolTip": "Controllers\\CartsController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAswLQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:20:00.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T11:05:47.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:17:31.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Views\\Carts\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Carts\\Index.cshtml",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Views\\Carts\\Index.cshtml",
+              "RelativeToolTip": "Views\\Carts\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAiwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T12:01:55.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SalesController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\SalesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SalesController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\SalesController.cs",
+              "RelativeToolTip": "Controllers\\SalesController.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:20:51.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductsSoldsController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\ProductsSoldsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsSoldsController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\AuthFoodDelivery\\AuthFoodDelivery\\Controllers\\ProductsSoldsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsSoldsController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAkwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:21:49.684Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

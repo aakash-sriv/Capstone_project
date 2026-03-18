@@ -1,0 +1,14 @@
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\bin\Debug\net10.0\ConsoleAppForLambdaFunc.exe
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\bin\Debug\net10.0\ConsoleAppForLambdaFunc.deps.json
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\bin\Debug\net10.0\ConsoleAppForLambdaFunc.runtimeconfig.json
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\bin\Debug\net10.0\ConsoleAppForLambdaFunc.dll
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\bin\Debug\net10.0\ConsoleAppForLambdaFunc.pdb
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\obj\Debug\net10.0\ConsoleAppForLambdaFunc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\obj\Debug\net10.0\ConsoleAppForLambdaFunc.AssemblyInfoInputs.cache
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\obj\Debug\net10.0\ConsoleAppForLambdaFunc.AssemblyInfo.cs
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\obj\Debug\net10.0\ConsoleAppForLambdaFunc.csproj.CoreCompileInputs.cache
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\obj\Debug\net10.0\ConsoleAppForLambdaFunc.dll
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\obj\Debug\net10.0\refint\ConsoleAppForLambdaFunc.dll
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\obj\Debug\net10.0\ConsoleAppForLambdaFunc.pdb
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\obj\Debug\net10.0\ConsoleAppForLambdaFunc.genruntimeconfig.cache
+C:\Users\iaman\source\repos\ConsoleAppForLambdaFunc\obj\Debug\net10.0\ref\ConsoleAppForLambdaFunc.dll

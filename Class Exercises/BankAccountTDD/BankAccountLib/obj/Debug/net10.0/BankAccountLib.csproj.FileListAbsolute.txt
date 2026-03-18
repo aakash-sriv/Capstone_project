@@ -1,0 +1,11 @@
+C:\Users\iaman\source\repos\BankAccountTDD\BankAccountLib\bin\Debug\net10.0\BankAccountLib.deps.json
+C:\Users\iaman\source\repos\BankAccountTDD\BankAccountLib\bin\Debug\net10.0\BankAccountLib.dll
+C:\Users\iaman\source\repos\BankAccountTDD\BankAccountLib\bin\Debug\net10.0\BankAccountLib.pdb
+C:\Users\iaman\source\repos\BankAccountTDD\BankAccountLib\obj\Debug\net10.0\BankAccountLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iaman\source\repos\BankAccountTDD\BankAccountLib\obj\Debug\net10.0\BankAccountLib.AssemblyInfoInputs.cache
+C:\Users\iaman\source\repos\BankAccountTDD\BankAccountLib\obj\Debug\net10.0\BankAccountLib.AssemblyInfo.cs
+C:\Users\iaman\source\repos\BankAccountTDD\BankAccountLib\obj\Debug\net10.0\BankAccountLib.csproj.CoreCompileInputs.cache
+C:\Users\iaman\source\repos\BankAccountTDD\BankAccountLib\obj\Debug\net10.0\BankAccountLib.dll
+C:\Users\iaman\source\repos\BankAccountTDD\BankAccountLib\obj\Debug\net10.0\refint\BankAccountLib.dll
+C:\Users\iaman\source\repos\BankAccountTDD\BankAccountLib\obj\Debug\net10.0\BankAccountLib.pdb
+C:\Users\iaman\source\repos\BankAccountTDD\BankAccountLib\obj\Debug\net10.0\ref\BankAccountLib.dll
