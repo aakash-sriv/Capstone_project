@@ -1,0 +1,14 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  FractoServer -> D:\Wipro-Capstone\FractoServer\FractoServer\bin\Debug\net8.0\FractoServer.dll
+D:\Wipro-Capstone\FractoServer\FractoServer.Tests\DoctorControllerTests.cs(144,25): error CS0103: The name 'doctor' does not exist in the current context [D:\Wipro-Capstone\FractoServer\FractoServer.Tests\FractoServer.Tests.csproj]
+D:\Wipro-Capstone\FractoServer\FractoServer.Tests\DoctorControllerTests.cs(193,37): warning CS8602: Dereference of a possibly null reference. [D:\Wipro-Capstone\FractoServer\FractoServer.Tests\FractoServer.Tests.csproj]
+
+Build FAILED.
+
+D:\Wipro-Capstone\FractoServer\FractoServer.Tests\DoctorControllerTests.cs(193,37): warning CS8602: Dereference of a possibly null reference. [D:\Wipro-Capstone\FractoServer\FractoServer.Tests\FractoServer.Tests.csproj]
+D:\Wipro-Capstone\FractoServer\FractoServer.Tests\DoctorControllerTests.cs(144,25): error CS0103: The name 'doctor' does not exist in the current context [D:\Wipro-Capstone\FractoServer\FractoServer.Tests\FractoServer.Tests.csproj]
+    1 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:02.18

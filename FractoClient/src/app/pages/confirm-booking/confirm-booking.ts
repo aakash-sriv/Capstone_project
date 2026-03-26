@@ -48,19 +48,50 @@ export class ConfirmBooking implements OnInit {
     });
   }
 
+  /** Parses slot labels like "10:00–10:30 AM", "10:00-10:30 AM", "11:30 AM–12:00 PM", or legacy "10:00 AM". */
+  private parseSlotStartLocalDate(slot: string): Date | null {
+    const trimmed = slot.trim();
+    const cross = trimmed.match(
+      /^(\d{1,2}):(\d{2})\s*(AM|PM)\s*[-–—]\s*(\d{1,2}):(\d{2})\s*(AM|PM)$/i
+    );
+    if (cross) {
+      let h = parseInt(cross[1], 10);
+      const mi = parseInt(cross[2], 10);
+      const ap = cross[3].toUpperCase();
+      if (ap === 'PM' && h !== 12) h += 12;
+      if (ap === 'AM' && h === 12) h = 0;
+      const d = new Date();
+      d.setHours(h, mi, 0, 0);
+      return d;
+    }
+    const single = trimmed.match(/^(.+?)\s+(AM|PM)$/i);
+    if (!single) return null;
+    const ampm = single[2].toUpperCase();
+    const timePart = single[1].trim();
+    const startStr = timePart.split(/\s*[-–—]\s*/)[0].trim();
+    const hm = startStr.match(/^(\d{1,2}):(\d{2})$/);
+    if (!hm) return null;
+    let hours = parseInt(hm[1], 10);
+    const minutes = parseInt(hm[2], 10);
+    if (ampm === 'PM' && hours !== 12) hours += 12;
+    if (ampm === 'AM' && hours === 12) hours = 0;
+    const appointmentDate = new Date();
+    appointmentDate.setHours(hours, minutes, 0, 0);
+    return appointmentDate;
+  }
+
   confirmBooking() {
     if (!this.booking) return;
     this.loading = true;
     this.errorMessage = '';
 
-    // Construct AppointmentDate
-    const [time, ampm] = this.booking.slot.split(' ');
-    let [hours, minutes] = time.split(':').map(Number);
-    if (ampm === 'PM' && hours !== 12) hours += 12;
-    if (ampm === 'AM' && hours === 12) hours = 0;
-
-    const appointmentDate = new Date();
-    appointmentDate.setHours(hours, minutes, 0, 0);
+    const appointmentDate = this.parseSlotStartLocalDate(this.booking.slot);
+    if (!appointmentDate) {
+      this.loading = false;
+      this.errorMessage = 'Invalid time slot. Please go back and choose a slot again.';
+      this.cdr.detectChanges();
+      return;
+    }
 
     const token = localStorage.getItem('token');
     const headers = new HttpHeaders().set('Authorization', `Bearer ${token}`);
@@ -85,7 +116,11 @@ export class ConfirmBooking implements OnInit {
         },
         error: (err) => {
           this.loading = false;
-          this.errorMessage = 'Failed to confirm booking. Please try again.';
+          if (err.status === 409) {
+            this.errorMessage = 'This time slot was just booked by someone else. Please go back and choose a different slot.';
+          } else {
+            this.errorMessage = 'Failed to confirm booking. Please try again.';
+          }
           this.cdr.detectChanges();
           console.error(err);
         }

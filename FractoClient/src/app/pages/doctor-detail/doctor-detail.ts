@@ -7,13 +7,15 @@ interface Doctor {
   name: string;
   city: string;
   rating: number;
+  imageUrl?: string;
   specialization: string;
 }
 
 interface TimeSlot {
-  label: string;      // e.g. "10:00 AM"
-  value: string;      // e.g. "10:00"
+  label: string;      // e.g. "10:00–10:30 AM"
+  value: string;      // e.g. "10:00" (slot start, 24h)
   selected: boolean;
+  booked: boolean;
 }
 
 @Component({
@@ -30,6 +32,9 @@ export class DoctorDetail implements OnInit {
   casesThisWeek = 0;
   selectedSlot: TimeSlot | null = null;
   slots: TimeSlot[] = [];
+
+  // Avatar failure state
+  doctorImageFailed = false;
 
   // Stats shown on the card
   yearsExperience = 0;
@@ -49,12 +54,11 @@ export class DoctorDetail implements OnInit {
     this.http.get<Doctor>(`${this.API}/api/doctor/${id}`).subscribe({
       next: (doc) => {
         this.doctor = doc;
-        this.loading = false;
         this.casesThisWeek = Math.floor(Math.random() * 18) + 5;
         this.yearsExperience = Math.floor(Math.random() * 15) + 4;
         this.patientsSatisfied = Math.floor(Math.random() * 200) + 800;
         this.buildSlots();
-        this.cdr.detectChanges();
+        this.fetchBookedSlots(doc.doctorId);
       },
       error: () => {
         this.loading = false;
@@ -64,19 +68,37 @@ export class DoctorDetail implements OnInit {
     });
   }
 
+  private slotFace12h(h24: number, minutes: number): { face: string; ampm: 'AM' | 'PM' } {
+    const ampm: 'AM' | 'PM' = h24 < 12 ? 'AM' : 'PM';
+    let h12 = h24 % 12;
+    if (h12 === 0) h12 = 12;
+    const minStr = minutes === 0 ? '00' : '30';
+    return { face: `${h12}:${minStr}`, ampm };
+  }
+
   buildSlots() {
-    // 10:00 AM → 5:00 PM, every 30 minutes
-    // Last slot starts at 4:30 PM (end 5:00 PM)
+    // 10:00 AM → 5:00 PM, 30-minute windows (label shows start–end)
     const slots: TimeSlot[] = [];
-    for (let h = 10; h < 17; h++) {
-      for (let m = 0; m < 60; m += 30) {
-        const hour12 = h > 12 ? h - 12 : h;
-        const ampm   = h < 12 ? 'AM' : 'PM';
+    for (let h = 10; h <= 16; h++) {
+      for (const m of [0, 30] as const) {
+        let endH = h;
+        let endM = m + 30;
+        if (endM >= 60) {
+          endH++;
+          endM -= 60;
+        }
+        const start = this.slotFace12h(h, m);
+        const end = this.slotFace12h(endH, endM);
+        const label =
+          start.ampm === end.ampm
+            ? `${start.face}–${end.face} ${start.ampm}`
+            : `${start.face} ${start.ampm}–${end.face} ${end.ampm}`;
         const minStr = m === 0 ? '00' : '30';
         slots.push({
-          label: `${hour12}:${minStr} ${ampm}`,
+          label,
           value: `${String(h).padStart(2, '0')}:${minStr}`,
           selected: false,
+          booked: false,
         });
       }
     }
@@ -84,9 +106,39 @@ export class DoctorDetail implements OnInit {
   }
 
   selectSlot(slot: TimeSlot) {
+    if (slot.booked) return;
     this.slots.forEach(s => s.selected = false);
     slot.selected = true;
     this.selectedSlot = slot;
+  }
+
+  private fetchBookedSlots(doctorId: number) {
+    const today = new Date().toISOString().split('T')[0];
+    const token = localStorage.getItem('token');
+    const headers: any = token ? { Authorization: `Bearer ${token}` } : {};
+
+    this.http.get<string[]>(`${this.API}/api/appointment/booked-slots/${doctorId}?date=${today}`,
+      { headers })
+      .subscribe({
+        next: (bookedDates) => {
+          const bookedHours = new Set(
+            bookedDates.map(d => {
+              const dt = new Date(d);
+              const h = String(dt.getHours()).padStart(2, '0');
+              const m = dt.getMinutes() === 0 ? '00' : '30';
+              return `${h}:${m}`;
+            })
+          );
+          // Remove booked slots entirely
+          this.slots = this.slots.filter(slot => !bookedHours.has(slot.value));
+          this.loading = false;
+          this.cdr.detectChanges();
+        },
+        error: () => {
+          this.loading = false;
+          this.cdr.detectChanges();
+        }
+      });
   }
 
   proceedToConfirm() {
@@ -112,22 +164,27 @@ export class DoctorDetail implements OnInit {
     return colors[name.charCodeAt(0) % colors.length];
   }
 
+  onDoctorImageError() {
+    this.doctorImageFailed = true;
+    this.cdr.detectChanges();
+  }
+
   getInitials(name: string): string {
     return name.split(' ').map(w => w[0]).join('').toUpperCase().slice(0, 2);
   }
 
   getSpecBadgeClass(spec: string): string {
     const map: Record<string, string> = {
-      'Cardiology':    'spec-red',
-      'Neurology':     'spec-violet',
-      'Pediatrics':    'spec-green',
-      'Orthopedics':   'spec-blue',
-      'Dermatology':   'spec-pink',
-      'Gynecology':    'spec-fuchsia',
-      'Oncology':      'spec-orange',
-      'Psychiatry':    'spec-teal',
-      'Ophthalmology': 'spec-sky',
+      'Cardiology':    'bg-red-50 text-red-700',
+      'Neurology':     'bg-violet-50 text-violet-700',
+      'Pediatrics':    'bg-emerald-50 text-emerald-700',
+      'Orthopedics':   'bg-blue-50 text-blue-700',
+      'Dermatology':   'bg-pink-50 text-pink-700',
+      'Gynecology':    'bg-fuchsia-50 text-fuchsia-700',
+      'Oncology':      'bg-orange-50 text-orange-700',
+      'Psychiatry':    'bg-teal-50 text-teal-700',
+      'Ophthalmology': 'bg-sky-50 text-sky-700',
     };
-    return map[spec] ?? 'spec-indigo';
+    return map[spec] ?? 'bg-indigo-50 text-indigo-700';
   }
 }

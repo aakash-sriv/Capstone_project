@@ -1,1 +1,10 @@
-/* Confirm Booking page styles */
+/* Confirm Booking — Dark Mode Fine-tuning */
+
+/* Success bounce animation */
+@keyframes bounce-once {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.animate-bounce-once {
+  animation: bounce-once 0.6s ease-in-out;
+}

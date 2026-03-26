@@ -8,6 +8,7 @@ interface Doctor {
   name: string;
   city: string;
   rating: number;
+  imageUrl?: string;
   specialization: string;
 }
 
@@ -40,7 +41,8 @@ export class Dashboard implements OnInit {
   username = '';
 
 
-  // Tab navigation
+  // Tab navigation & Sidebar state
+  isSidebarOpen: boolean = false;
   private _activeTab: 'overview' | 'appointments' | 'find' | 'admin' = 'overview';
   get activeTab() { return this._activeTab; }
   set activeTab(val: 'overview' | 'appointments' | 'find' | 'admin') {
@@ -53,6 +55,16 @@ export class Dashboard implements OnInit {
     }
     if (val === 'admin') {
       this.loadAllAppointmentsForAdmin();
+    }
+  }
+
+  toggleSidebar() {
+    this.isSidebarOpen = !this.isSidebarOpen;
+  }
+
+  closeSidebar() {
+    if (this.isSidebarOpen) {
+      this.isSidebarOpen = false;
     }
   }
 
@@ -78,6 +90,21 @@ export class Dashboard implements OnInit {
   ratingAppointmentId: number | null = null;
   ratingScore: number = 5;
   ratingComment: string = '';
+  ratedDoctorIds = new Set<number>();
+  doctorImageFailed = new Set<number>();
+
+  // Add / Edit Doctor state (Admin)
+  isDoctorModalOpen = false;
+  editingDoctorId: number | null = null;
+  addDoctorError = '';
+  addDoctorLoading = false;
+  newDoctor = {
+    name: '',
+    city: '',
+    specialization: '',
+    rating: 5.0,
+    imageUrl: ''
+  };
 
   constructor(
     private http: HttpClient, 
@@ -99,6 +126,7 @@ export class Dashboard implements OnInit {
     
     this.loadSpecializations();
     this.loadAllDoctors();
+    this.loadMyRatedDoctors();
 
     // Start SignalR
     this.notificationService.startConnection();
@@ -134,7 +162,13 @@ export class Dashboard implements OnInit {
 
   loadSpecializations() {
     this.http.get<Specialization[]>(`${this.API}/api/specialization`)
-      .subscribe({ next: (data) => this.specializations = data });
+      .subscribe({ next: (data) => {
+        this.specializations = data;
+        // set default specialization for the form if it is empty
+        if (this.specializations.length > 0 && !this.newDoctor.specialization) {
+          this.newDoctor.specialization = this.specializations[0].specializationName;
+        }
+      }});
   }
 
   loadAllDoctors() {
@@ -159,6 +193,7 @@ export class Dashboard implements OnInit {
       .subscribe({
         next: (data) => {
           this.appointments = data;
+          this.loadMyRatedDoctors();
           this.appointmentsLoading = false;
           this.cdr.detectChanges();
         },
@@ -166,6 +201,18 @@ export class Dashboard implements OnInit {
           this.appointmentsLoading = false; 
           this.cdr.detectChanges();
         }
+      });
+  }
+
+  private loadMyRatedDoctors() {
+    const token = localStorage.getItem('token');
+    if (!token) return;
+    const headers = new HttpHeaders().set('Authorization', `Bearer ${token}`);
+
+    this.http.get<number[]>(`${this.API}/api/rating/my-doctors`, { headers })
+      .subscribe({
+        next: (ids) => this.ratedDoctorIds = new Set((ids ?? []).map(n => Number(n))),
+        error: () => { /* keep old set */ }
       });
   }
 
@@ -242,15 +289,41 @@ export class Dashboard implements OnInit {
   }
 
   canRate(app: Appointment): boolean {
-    const now = new Date();
-    const apptDate = new Date(app.appointmentDate);
-    return app.status === 'Confirmed' && apptDate < now;
+    const now = Date.now();
+    const apptDate = new Date(app.appointmentDate).getTime();
+    return app.status === 'Confirmed' && apptDate <= now && !this.ratedDoctorIds.has(Number(app.doctorId));
   }
 
   startRating(app: Appointment) {
     this.ratingAppointmentId = app.appointmentId;
     this.ratingScore = 5;
     this.ratingComment = '';
+  }
+
+  cancelRating() {
+    this.ratingAppointmentId = null;
+    this.ratingComment = '';
+  }
+
+  private ratingErrorMessage(err: unknown): string {
+    const e = err as { error?: unknown; message?: string };
+    const body = e.error;
+    if (typeof body === 'string') return body;
+    if (body && typeof body === 'object') {
+      const o = body as Record<string, unknown>;
+      if (typeof o['message'] === 'string' && o['message'] !== 'One or more validation errors occurred.') {
+        return o['message'];
+      }
+      const errors = o['errors'];
+      if (errors && typeof errors === 'object') {
+        for (const key of Object.keys(errors as Record<string, unknown>)) {
+          const arr = (errors as Record<string, unknown>)[key];
+          if (Array.isArray(arr) && arr[0]) return String(arr[0]);
+        }
+      }
+      if (typeof o['title'] === 'string') return o['title'];
+    }
+    return e.message || 'Could not submit rating.';
   }
 
   submitRating(app: Appointment) {
@@ -260,25 +333,136 @@ export class Dashboard implements OnInit {
     const headers = new HttpHeaders().set('Authorization', `Bearer ${token}`);
 
     const body = {
-      doctorId: app.doctorId,
-      score: this.ratingScore,
-      comment: this.ratingComment
+      appointmentId: Number(app.appointmentId),
+      score: Number(this.ratingScore),
+      comment: this.ratingComment.trim() || null,
     };
 
     this.http.post(`${this.API}/api/rating`, body, { headers })
       .subscribe({
         next: () => {
-          alert('Thanks for rating this doctor.');
+          alert('Rating submitted. The doctor\'s average rating has been updated.');
           this.ratingAppointmentId = null;
           this.ratingComment = '';
+          this.ratedDoctorIds.add(Number(app.doctorId));
           this.loadAllDoctors();      // refresh overview ratings
           this.loadMyAppointments();  // keep list up to date
         },
         error: (err) => {
-          const msg = typeof err.error === 'string'
-            ? err.error
-            : (err.error?.message ?? 'Could not submit rating.');
-          alert(msg);
+          alert(this.ratingErrorMessage(err));
+          console.error(err);
+        }
+      });
+  }
+
+  // --- ADMIN: ADD / EDIT / DELETE DOCTOR ---
+
+  openAddDoctorModal() {
+    this.addDoctorError = '';
+    this.isDoctorModalOpen = true;
+    this.editingDoctorId = null;
+    this.newDoctor = { name: '', city: '', specialization: this.specializations.length ? this.specializations[0].specializationName : '', rating: 5.0, imageUrl: '' };
+  }
+
+  openEditDoctorModal(doc: Doctor, event: Event) {
+    if (event) event.stopPropagation();
+    this.addDoctorError = '';
+    this.isDoctorModalOpen = true;
+    this.editingDoctorId = doc.doctorId;
+    this.newDoctor = {
+      name: doc.name,
+      city: doc.city,
+      specialization: doc.specialization,
+      rating: doc.rating,
+      imageUrl: doc.imageUrl || ''
+    };
+  }
+
+  closeDoctorModal() {
+    this.isDoctorModalOpen = false;
+    this.addDoctorError = '';
+  }
+
+  submitDoctor() {
+    this.addDoctorError = '';
+
+    if (!this.newDoctor.name || !this.newDoctor.city || !this.newDoctor.specialization) {
+      this.addDoctorError = 'Please fill out name, city, and specialization.';
+      return;
+    }
+
+    if (this.newDoctor.rating < 1 || this.newDoctor.rating > 5) {
+      this.addDoctorError = 'Rating must be between 1 and 5.';
+      return;
+    }
+
+    const token = localStorage.getItem('token');
+    const headers = new HttpHeaders().set('Authorization', `Bearer ${token}`);
+
+    const payload = {
+      name: this.newDoctor.name,
+      city: this.newDoctor.city,
+      specialization: this.newDoctor.specialization,
+      rating: Number(this.newDoctor.rating),
+      imageUrl: this.newDoctor.imageUrl.trim() || null
+    };
+
+    this.addDoctorLoading = true;
+    
+    if (this.editingDoctorId) {
+      this.http.put(`${this.API}/api/doctor/${this.editingDoctorId}`, payload, { headers })
+        .subscribe({
+          next: () => {
+            this.addDoctorLoading = false;
+            this.closeDoctorModal();
+            this.loadAllDoctors(); // Refresh the list
+            this.cdr.detectChanges(); // Force UI update
+          },
+          error: (err) => {
+            this.addDoctorLoading = false;
+            this.addDoctorError = this.ratingErrorMessage(err);
+            this.cdr.detectChanges(); // Force UI update
+            console.error(err);
+          }
+        });
+    } else {
+      this.http.post(`${this.API}/api/doctor`, payload, { headers })
+        .subscribe({
+          next: () => {
+            this.addDoctorLoading = false;
+            this.closeDoctorModal();
+            this.loadAllDoctors(); // Refresh the list
+            this.cdr.detectChanges(); // Force UI update
+          },
+          error: (err) => {
+            this.addDoctorLoading = false;
+            this.addDoctorError = this.ratingErrorMessage(err);
+            this.cdr.detectChanges(); // Force UI update
+            console.error(err);
+          }
+        });
+    }
+  }
+
+  deleteDoctor(id: number, name: string, event?: Event) {
+    if (event) event.stopPropagation();
+    
+    if (!confirm(`Are you sure you want to permanently delete Dr. ${name}? This will remove all their appointments and ratings.`)) {
+      return;
+    }
+
+    const token = localStorage.getItem('token');
+    const headers = new HttpHeaders().set('Authorization', `Bearer ${token}`);
+
+    this.http.delete(`${this.API}/api/doctor/${id}`, { headers })
+      .subscribe({
+        next: () => {
+          this.loadAllDoctors(); // Refresh the grid
+          if (this.activeTab === 'appointments') this.loadMyAppointments();
+          if (this.activeTab === 'admin') this.loadAllAppointmentsForAdmin();
+        },
+        error: (err) => {
+          alert('Failed to delete doctor: ' + this.ratingErrorMessage(err));
           console.error(err);
         }
       });
@@ -334,6 +518,13 @@ export class Dashboard implements OnInit {
     return colors[name.charCodeAt(0) % colors.length];
   }
 
+  onDoctorImageError(doc: Doctor) {
+    this.doctorImageFailed.add(doc.doctorId);
+    this.cdr.detectChanges();
+  }
+
+// Removed fallback photo logic
+
   getInitials(name: string): string {
     return name.split(' ').map(w => w[0]).join('').toUpperCase().slice(0, 2);
   }
@@ -353,12 +544,13 @@ export class Dashboard implements OnInit {
     return map[spec] ?? 'bg-indigo-50 text-indigo-700';
   }
 
-  logout() {
+  logout(event?: Event) {
+    event?.preventDefault();
     localStorage.removeItem('token');
     localStorage.removeItem('role');
     localStorage.removeItem('userId');
     localStorage.removeItem('username');
     this.notificationService.stopConnection();
-    this.router.navigate(['/login']);
+    this.router.navigate(['/']);
   }
 }

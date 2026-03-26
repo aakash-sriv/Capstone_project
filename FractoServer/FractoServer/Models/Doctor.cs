@@ -14,6 +14,8 @@ namespace FractoServer.Models
 
         public double Rating { get; set; }
 
+        public string? ImageUrl { get; set; }
+
         public int SpecializationId { get; set; }
 
         [ForeignKey("SpecializationId")]

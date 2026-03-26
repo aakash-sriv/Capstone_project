@@ -7,11 +7,14 @@ import { Subject } from 'rxjs';
 })
 export class NotificationService {
   private hubConnection: signalR.HubConnection | null = null;
+  private isConnected = false;
   public notifications$ = new Subject<any>();
 
   constructor() { }
 
   public startConnection() {
+    if (this.isConnected || this.hubConnection) return;
+
     this.hubConnection = new signalR.HubConnectionBuilder()
       .withUrl('http://localhost:5207/notificationHub', {
         skipNegotiation: true,
@@ -24,6 +27,7 @@ export class NotificationService {
       .start()
       .then(() => {
         console.log('SignalR Connection Started');
+        this.isConnected = true;
         this.registerEvents();
         this.joinGroups();
       })
@@ -55,5 +59,7 @@ export class NotificationService {
 
   public stopConnection() {
     this.hubConnection?.stop();
+    this.hubConnection = null;
+    this.isConnected = false;
   }
 }

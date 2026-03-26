@@ -39,7 +39,13 @@ export class Register {
           });
         },
         error: (err) => {
-          this.errorMessage = 'Registration failed. Try again.';
+          if (err.status === 409) {
+            this.errorMessage = err.error?.message || 'Username already taken.';
+          } else if (err.status === 400) {
+            this.errorMessage = err.error?.message || 'Invalid input. Please check your details.';
+          } else {
+            this.errorMessage = 'Registration failed. Please try again.';
+          }
           console.error(err);
         }
       });

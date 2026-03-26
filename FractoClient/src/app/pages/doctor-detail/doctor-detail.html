@@ -30,9 +30,18 @@
       <div class="px-8 pb-8">
         <!-- Avatar overlapping banner -->
         <div class="-mt-14 mb-5 flex items-end justify-between flex-wrap gap-4">
-          <div class="w-24 h-24 rounded-2xl border-4 border-white shadow-xl flex items-center justify-center text-white text-2xl font-bold flex-shrink-0"
-            [style.background]="getAvatarColor(doctor.name)">
-            {{ getInitials(doctor.name) }}
+          <div class="w-24 h-24 rounded-2xl border-4 border-white shadow-xl flex items-center justify-center text-white text-2xl font-bold flex-shrink-0 bg-white overflow-hidden relative"
+            [style.background]="!doctor.imageUrl || doctorImageFailed ? getAvatarColor(doctor.name) : 'white'">
+            
+            <img *ngIf="doctor.imageUrl && !doctorImageFailed"
+                 [src]="doctor.imageUrl"
+                 [alt]="'Dr. ' + doctor.name"
+                 class="w-full h-full object-cover"
+                 (error)="onDoctorImageError()" />
+                 
+            <div *ngIf="!doctor.imageUrl || doctorImageFailed" class="w-full h-full flex items-center justify-center">
+              {{ getInitials(doctor.name) }}
+            </div>
           </div>
           <span class="px-4 py-1.5 rounded-full text-sm font-semibold shadow-sm"
             [ngClass]="getSpecBadgeClass(doctor.specialization)"
